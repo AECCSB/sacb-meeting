@@ -32,9 +32,9 @@ layout: page
 + Abstract Selected Speaker - **TBD**
 + Abstract Selected Speaker - **TBD**
 
-**2:40 – 3:10 pm**		Coffee Break
+**2:40 – 3:00 pm**		Coffee Break
 
-**3:10 – 4:50 pm**		Session #3: Postdoc Spotlight
+**3:00 – 4:50 pm**		Session #3: Postdoc Spotlight
 
 + Abstract Selected Speaker - **TBD**
 + Abstract Selected Speaker - **TBD**
