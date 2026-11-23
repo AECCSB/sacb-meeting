@@ -15,7 +15,7 @@ The conference will be held in the Elliman Conference Center in the Anschutz Hea
 
 For those of you traveling to Denver, please note that you can conveniently use ride-share apps to get to your hotels from Denver International Airport. This will ensure a smooth and hassle-free start to your conference experience.
 
-We are pleased to offer a special University rate for conference attendees at [The Benson Hotel](https://thebensonhotel.com/) ($149), conveniently located on campus where the conference is being held. To take advantage of this rate, please contact Brenna Buckley at bbuckley@thebensonhotel.com Enjoy your stay in comfort and style at one of the city's premier hotels!
+The Benson Hotel, a short walk from the conference venue, is offer rooms at $149 per night. Please use [this link](https://be.synxis.com/?Hotel=39664&Chain=6052&arrive=2027-01-21&depart=2027-01-23&adult=1&child=0&group=SACB) to book your room. 
 
 For any and all travel questions please do not hesitate to reach out to Ashley Boshoven at Ashley.boshoven@cuanschutz.edu
 
