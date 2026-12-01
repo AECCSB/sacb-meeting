@@ -112,7 +112,7 @@ GEM
     jekyll-watch (2.2.1)
       listen (~> 3.0)
     json (2.21.2)
-    kramdown (2.5.2)
+    kramdown (2.6.1)
       rexml (>= 3.4.4)
     kramdown-parser-gfm (1.1.0)
       kramdown (~> 2.0)
@@ -228,7 +228,7 @@ DEPENDENCIES
   jekyll (~> 4.4)
   jekyll-archives (~> 2.3)
   jekyll-sitemap (~> 1.4)
-  kramdown (~> 2.5)
+  kramdown (~> 2.6)
 
 RUBY VERSION
    ruby 3.3.10p183
