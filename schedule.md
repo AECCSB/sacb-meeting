@@ -14,14 +14,14 @@ layout: page
 
 **8:20 – 8:30 am**		Opening remarks by **Paul Macklin, PhD, Indiana University, Bloomington**
 
-**8:30 – 9:30 am**		Opening Keynote - **Trey Ideker, PhD, UCSD**
+**8:30 – 9:30 am**		Opening Keynote -  **Elaine Mardis, PhD, National Children's Hospital**
 
 **9:30 – 11:10 am**		Session #1: Systems Pharmacology and Translational Systems Biology
 
 + Invited Speaker - **Greg Thurber, PhD, University of Michigan**
 + Invited Speaker - **Liling Wan, PhD, University of Pennsylvania**
-+ Abstract Selected Speaker - **TBD**
-+ Abstract Selected Speaker - **TBD**
++ Abstract Selected Speaker - **Paul Schwerd-Kleine, PhD, Novartis**
++ Abstract Selected Speaker - **Jennifer Rangel Ambriz, PhD, City of Hope**
   
 **11:30 – 1:00 pm**		Lunch + “Meet the PIs” Lunch Tables
 
@@ -29,17 +29,17 @@ layout: page
 
 + Invited Speaker - **Deepak Nagrath, PhD, University of Michigan**
 + Invited Speaker - **Katherine Aird, PhD, The Wistar Institute**
-+ Abstract Selected Speaker - **TBD**
-+ Abstract Selected Speaker - **TBD**
++ Abstract Selected Speaker - **Gina Bouchard, PhD, CU Anschutz**
++ Abstract Selected Speaker - **Dylan Ross, PhD, PNNL**
 
 **2:40 – 3:00 pm**		Coffee Break
 
 **3:00 – 4:50 pm**		Session #3: Postdoc Spotlight
 
-+ Abstract Selected Speaker - **TBD**
-+ Abstract Selected Speaker - **TBD**
-+ Abstract Selected Speaker - **TBD**
-+ Abstract Selected Speaker - **TBD**
++ Abstract Selected Speaker - **Shinya Kusumoto, UCLA**
++ Abstract Selected Speaker - **Kishore Hari, Northeastern**
++ Abstract Selected Speaker - **Awino Maureiq Edith Ojwang, MDA**
++ Abstract Selected Speaker - **Qingxiang Nick Lin, MGH/Harvard**
 
 **4:50 – 5:00 pm**		Lightning talks from selected posters
 
@@ -56,8 +56,8 @@ layout: page
 
 + Invited Speaker - **David Basanta, PhD, Moffitt Cancer Center**
 + Invited Speaker - **Yogesh Goyal, PhD, Northwestern University**
-+ Abstract Selected Speaker - **TBD**
-+ Abstract Selected Speaker - **TBD**
++ Abstract Selected Speaker - **Sanika Milind Thaku, Northeastern**
++ Abstract Selected Speaker - **Luisa Quezada Ziesse, Rutgers**
 
 **10:40 – 10:50 am**		Lightning talks from selected posters 
 
@@ -77,9 +77,9 @@ layout: page
 
 + Invited Speaker - **Heiko Enderling, PhD, FSMB, MD Anderson Cancer Center**
 + Invited Speaker - **Alexandra Naba, PhD, University of Illinois, Chicago**
-+ Abstract Selected Speaker - **TBD**
-+ Abstract Selected Speaker - **TBD**
-
++ Abstract Selected Speaker - **Kenneth Hu, PhD, MD Anderson**
++ Abstract Selected Speaker - **Emily Lasse Opsahl, PhD, University of Maryland**
+  
 **6:30 – 8:30 pm**		Conference Dinner
 
 ## Saturday, January 23, 2027
@@ -90,12 +90,12 @@ layout: page
 
 + Invited Speaker - **Michelle Mendoza, PhD, University of Utah**
 + Invited Speaker - **Jared Toettcher, PhD, Princeton University**
-+ Abstract Selected Speaker - **TBD**
-+ Abstract Selected Speaker - **TBD**
++ Abstract Selected Speaker - **Audrey Kidd, University of Virginia**
++ Abstract Selected Speaker - **Zanub Rahman, University of Colorado, Boulder**
   
 **10:40 – 11:00 am**		Coffee Break 
 
-**11:00 am – 12:00 pm**	Closing Keynote - **Elaine Mardis, PhD, National Children's Hospital**
+**11:00 am – 12:00 pm**	Closing Keynote - **Trey Ideker, PhD, UCSD, University of Oxford**
 
 **12:00 pm**		Closing remarks by **Michael Yaffe, MD, PhD, MIT**
 
