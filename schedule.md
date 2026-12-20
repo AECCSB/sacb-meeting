@@ -40,6 +40,7 @@ layout: page
 + Abstract Selected Speaker - **Kishore Hari, Northeastern**
 + Abstract Selected Speaker - **Awino Maureiq Edith Ojwang, MDA**
 + Abstract Selected Speaker - **Qingxiang Nick Lin, MGH/Harvard**
++ Abstract Selected Speaker - **Kelly Coutant, Fox Chase Cancer Center**
 
 **4:50 – 5:00 pm**		Lightning talks from selected posters
 
